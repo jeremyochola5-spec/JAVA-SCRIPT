@@ -1,0 +1,5 @@
+console.log("Hello world")
+console.log("Welcome to Modcom")
+console.log("Plese contact us")
+console.log("Share your comments below")
+console.log("We offeR quality sevices")
